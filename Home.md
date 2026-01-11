@@ -8,7 +8,7 @@ Welcome to the nejepratik8-README.md wiki!
 ---
 
 ## 🧑‍🎓 About Me
-- 📚 Currently studying Computer Science
+- 📚 Currently completed BCA from vsm's bba bca collage nipani.
 - 🌱 Learning programming, data structures, and web development
 - 🔭 Working on academic and personal projects
 - 🤝 Open to collaboration, internships, and learning opportunities
